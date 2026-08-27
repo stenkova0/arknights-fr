@@ -1,0 +1,147 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Dialog]
+[Character]
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Background(image="bg_cher_1",x=0, y=20, xScale=1.1, yScale=1.1, fadetime=1)]
+[Dialog]
+[Delay(time=1)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Comment est-ce possible...
+[name="Dobermann"]  Mais que... que se passe-t-il ici ?
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Image(image="avg_2_2",x=0, y=0, xScale=1, yScale=1, fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[ImageTween(xFrom=0, yFrom=0, xTo=0, yTo=-20, xScaleFrom=1, yScaleFrom=1, xScaleTo=1.1, yScaleTo=1.1, duration=15, block=false)]
+[name="Reunion Member"]  Fouillez toutes ces maisons ! Je veux que chaque pièce soit retournée de fond en comble !
+[name="Female"]  Lâchez-moi... ! Non ! Vous ne pouvez pas...
+[name="Reunion Member"]  Tu résistes ? Trop tard, sale Cherno !
+[name="Male"]  Fuis ! Ne t'inquiète pas pour moi... Sauve... notre enfant...
+[name="Child"]  Maman... Maman... !
+[name="Ursus Guard"]  Laissez tomber les civils ! Tenez vos positions ! Ces types masqués sont trop nombreux !
+[name="Reunion Member"]  Ne laissez pas les flics souffler ! Continuez à attaquer !
+[name="Ursus Guard"]  Où sont les renforts ?! On va se faire déborder...
+[name="Reunion Member"]  Attaquez, attaquez !!
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image]
+[Blocker(a=0, fadetime=1, block=true)]
+[Dialog]
+[Character(name="char_002_amiya_1#5")]
+[name="Amiya"]  Qu'est-ce qui se passe... ?! Pourquoi... Pourquoi Reunion fait ça... ?
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Après toutes ces années, les loups déguisés en agneaux montrent enfin les crocs.
+[Character(name="char_016_medic")]
+[name="Medic"]  Les Infectés... ils, ils attaquent les troupes d'Ursus !
+[Character(name="char_013_riop")]
+[name="Guard"]  Mais pourquoi ?! Défier le gouvernement d'Ursus comme ça, c'est du suicide !
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Non, regardez l'intensité de cette attaque. C'est forcément une opération planifiée.
+[name="Dobermann"]  L'endroit d'où nous avons extrait le Docteur était censé être top secret... et pourtant, ils ont réussi à s'y infiltrer.
+[name="Dobermann"]  Il est possible que l'attaque de Reunion se soit déjà étendue à l'ensemble de Chernobog.
+[Character(name="char_013_riop")]
+[name="Guard"]  Non... Comment, comment est-ce possible...
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Chhhut !
+[StopMusic(fadetime=0.8)]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Dialog]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[name="Reunion Member A"]  T'as trouvé des Chernos en fuite ?
+[name="Reunion Member B"]  Je cherche encore !
+[name="Reunion Member A"]  Bien, faut pas qu'un seul s'échappe !
+[name="Reunion Member A"]  Ces monstres sans pitié... Je leur ferai payer ce qu'ils ont fait à ma famille !
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Dialog]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_016_medic")]
+[name="Medic"]  (*tousse*)
+[Dialog]
+[Character]
+[name="Reunion Member A"]  C'était quoi, ça ?
+[name="Reunion Member B"]  Par là !
+[PlayMusic(intro="$calamity_intro", key="$calamity_loop", volume=1, crossfade=1.5)]
+[Character(name="char_016_medic")]
+[name="Medic"]  (Mmph !)
+[name="Medic"]  (Ils... ils nous ont trouvés...)
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  (Silence !)
+[Character(name="char_016_medic")]
+[name="Medic"]  (Mmf... !)
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Dialog]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Dialog]
+[Delay(time=1)]
+[Character(name="char_1002_nsabr_2")]
+[Delay(time=1.5)]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Background]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[name="Female"]  ...Ngh...
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Background(image="bg_cher_1",x=0, y=20, xScale=1.1, yScale=1.1, fadetime=1)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[name="Reunion Member A"]  Par ici ! Je les ai trouvés !
+[name="Female"]  ...Nooooon !!!!
+[name="Female"]  Aaah ! Non, arrêtez...
+[name="Reunion Member B"]  ... !
+[name="Reunion Member B"]  Planquée dans une ruelle ?
+[name="Reunion Member B"]  Sors de là.
+[name="Female"]  Aaaaahh... !
+[name="Reunion Member B"]  Tu croyais vraiment qu'on te trouverait pas... ?
+[name="Female"]  Je... je suis désolée ! Je suis tellement désolée !! Par pitié, épargnez au moins mon enfant !
+[name="Reunion Member B"]  ...
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Dialog]
+[Character]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ...Il faut arrêter ça. Maintenant.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Amiya...
+[Character(name="char_002_amiya_1#7",name2="char_130_doberm_ex",focus=1)]
+[name="Amiya"]  J'ai conscience du risque, Instructrice Dobermann.
+[name="Amiya"]  C'est juste que... nous n'avons pas le luxe d'attendre que Reunion se disperse.
+[name="Amiya"]  De plus, personne ne sait combien de temps cette situation va durer...
+[name="Amiya"]  Par conséquent, le mieux serait d'éliminer l'ennemi puis de nous mettre en route. Vous ne pensez pas ?
+[Character(name="char_002_amiya_1#7",name2="char_130_doberm_ex",focus=2)]
+[name="Dobermann"]  ...
+[name="Dobermann"]  Compris. À vos ordres.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Toutes les escouades, écoutez.
+[name="Dobermann"]  L'effet de surprise est de notre côté — ces membres de Reunion ne savent pas encore que nous sommes là.
+[name="Dobermann"]  Rappelez-vous : soyez décisifs ! Neutralisez-les, vite et proprement.
+[name="Dobermann"]  Dr {@nickname}, rassemblez votre équipe. Il est temps de faire vos preuves.
+[name="Dobermann"]  Nous n'avons plus le temps pour le doute.
+[Decision(options="Il fallait me le dire plus tôt.;...;Un jeu d'enfant. Je m'en charge.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Hah.
+[name="Dobermann"]  Amiya, je compte sur toi.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Compris.
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Character(fadetime=0)]
+[Background(fadetime=0)]
+[Image(image="avg_1_3",x=0, y=-20, xScale=1.1, yScale=1.1, fadetime=1)]
+[ImageTween(xFrom=0, yFrom=-20, xTo=0, yTo=0, xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=4, block=false)]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[Delay(time=0.6)]
+[name="Amiya"]   'Silencieux nous resterons, tant que le conflit peut être évité--
+[name="Amiya"]   --mais bec et ongles nous combattrons, s'il le faut !'
+[name="Amiya"]  Le credo de Rhodes Island... a toujours été le même !
+[Delay(time=0.6)]
+[Dialog]
+[Image(image="avg_1_3",x=0, y=0, xScale=1, yScale=1, fadetime=1)]
+[PlaySound(key="$flashback", volume=0.7)]
+[ImageTween(xFrom=0, yFrom=0, xTo=0, yTo=-700, xScaleFrom=1, yScaleFrom=1, xScaleTo=8, yScaleTo=8, duration=1.6, block=false)]
+[PlaySound(key="$flashback", volume=0.7, Delay=0.3)]
+[PlaySound(key="$flashback", volume=0.7, Delay=0.7)]
+[Delay(time=0.2)]
+[Blocker(a=1,r=255, g=255, b=255, fadetime=0.3, block=true)]
+[Image]
+[Blocker(block=true, fadetime=0.5)]
