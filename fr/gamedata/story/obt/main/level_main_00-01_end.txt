@@ -1,0 +1,164 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第一关（后）
+[Background(image="bg_cher_1",fadetime=1,screenadapt="coverall")]
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[CameraShake(duration=1.5, xstrength=7, ystrength=5, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="char_1002_nsabr_2")]
+[Blocker(a=1, r=255, g=255, b=255, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, fadetime=1.5, block=true)]
+[name="Reunion Member"]  Argh...
+[name="Reunion Member"]  Vous... vous n'êtes pas d'Ursus...
+[Character(fadetime=0.7)]
+[Dialog]
+[Delay(time=0.7)]
+[Character(name="char_013_riop")]
+[name="Guard"]   *haah* *haah*...
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  On dirait qu'ils n'ont pas eu le temps de prévenir les autres.
+[name="Dobermann"]  ...Bien joué, Dr {@nickname}.
+[name="Dobermann"]  Je devrais vraiment réévaluer vos capacités de manière plus objective.
+[Character(name="char_016_medic")]
+[name="Medic"]  Hein ? Amiya... elle se dirige vers eux...
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Dialog]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Vous allez bien ?
+[Character(name="char_002_amiya_1#2",focus=-1)]
+[name="Female"]   Hein ? Oh, merci...
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Ce n'est rien. C'est notre...
+[Character(name="char_002_amiya_1#2",focus=-1)]
+[name="Female"]   Vous... Vous êtes aussi une Infectée ?
+[name="Female"]   Qu'est-ce que vous voulez ?! Ne faites pas de mal à mes enfants... Je vous en supplie, ne nous faites pas de mal...
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   ...
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Trouvez un endroit sûr où vous cacher.
+[Character(name="char_002_amiya_1",focus=-1)]
+[name="Female"]   *En pleurs*... Je vous en prie, ayez pitié... Laissez-nous partir...
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Dialog]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_016_medic")]
+[name="Medic"]  ...
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Est-ce que tout le monde a pu se reposer ?
+[Character(name="char_016_medic")]
+[name="Medic"]  Ah, moi ça va...
+[Decision(options="Pourquoi a-t-elle peur de toi ?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   ...
+[name="Amiya"]   Dr {@nickname}...
+[name="Amiya"]   Tu as déjà posé une question similaire, avant.
+[Decision(options="......", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Parce que je... suis une Infectée.
+[name="Amiya"]   Dobermann et moi, et la plupart des membres de Rhodes Island, le sommes aussi.
+[name="Amiya"]   Même ces membres de Reunion contre qui nous venons de nous battre...
+[name="Amiya"]   Nous avons contracté une terrible maladie. Quelque chose qui terrifie la plupart des gens...
+[name="Amiya"]   'L'Oripathie.'
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Ceux qui ont contracté l'Oripathie sont appelés les 'Infectés.'
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Dobermann...
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Ursus a toujours traité les Infectés durement.
+[name="Dobermann"]  Qui ne le fait pas ? Il se trouve simplement qu'Ursus se montre particulièrement froid sur la question.
+[name="Dobermann"]  La propagande apprend aux civils à craindre les Infectés. Personne ne sourcille quand on les traque, certains s'en réjouissent même.
+[name="Dobermann"]  C'est pour ça que Reunion a choisi cet endroit...
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Cependant... cette fois, ce n'est plus une simple protestation.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Ils sont passés à la violence à grande échelle.
+[name="Dobermann"]  Quand Ursus mettra fin aux émeutes, le sort des Infectés de Chernobog n'en sera que plus cruel.
+[name="Dobermann"]  ...En revanche, avec vous à nos côtés, Dr {@nickname}, la situation de Rhodes Island pourrait s'améliorer.
+[Decision(options="...Ça a aussi un rapport avec moi ?;...;Je vois, je dois être plutôt important.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Kal'tsit et Amiya ont toutes les deux mentionné que vous étiez un chercheur de pointe sur l'Oripathie.
+[name="Dobermann"]  ...Mais avec votre amnésie, je doute que vous soyez encore utile.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Ah... Instructrice, vous êtes trop sévère !
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  ...Peut-être arriverez-vous à vous réapproprier ces théories en vous y replongeant, comme vous avez retrouvé vos aptitudes au commandement ?
+[name="Dobermann"]  Après tout, vous êtes notre commandant de terrain...
+[name="Dobermann"]  Honnêtement, je n'aurais jamais cru qu'un neurologue puisse aussi être un maître tacticien...
+[name="Dobermann"]  Mais en vous voyant à l'œuvre, je peux le comprendre, d'une certaine manière.
+[name="Dobermann"]  Enfin, Rhodes Island en soi est très proche de votre domaine d'étude.
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Dialog]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_016_medic")]
+[name="Medic"]   Hé ! Bon sang ! Arrête de courir ! C'est l'heure de ton injection !
+[Character(name="char_016_medic",name2="char_013_riop",focus=2)]
+[name="Guard"]   Hein ? Hein ? Je t'ai dit que ça allait ! Je, je n'ai pas encore besoin de traitement !
+[Character(name="char_016_medic",name2="char_013_riop",focus=1)]
+[name="Medic"]   Tu dois faire ta piqûre pour ralentir tes symptômes !
+[name="Medic"]   Tu n'avais pas dit que tu avais des vertiges ?
+[Character(name="char_016_medic",name2="char_013_riop",focus=2)]
+[name="Guard"]   Ça n'a rien à voir !
+[Character(name="char_016_medic",name2="char_013_riop",focus=1)]
+[name="Medic"]   Et si d'autres symptômes se déclenchent en plein combat ?
+[name="Medic"]   Pour la sécurité de tout le monde, tu dois aussi prendre soin de toi !
+[Character(name="char_016_medic",name2="char_013_riop",focus=2)]
+[name="Guard"]   ...
+[Character(name="char_016_medic",name2="char_013_riop",focus=1)]
+[name="Medic"]   Ne bouge plus ! Je te fais la piqûre !
+[Character(name="char_016_medic",name2="char_013_riop",focus=2)]
+[name="Guard"]   Aaah ! !
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Dialog]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  ...
+[name="Dobermann"]  ...C'est ce que fait Rhodes Island. Nous cherchons un remède à l'infection, tout en nous attaquant aux problèmes que rencontrent les Infectés.
+[Character(name="char_130_doberm_ex",name2="char_002_amiya_1",focus=2)]
+[name="Amiya"]   C'est vrai. Il ne suffit pas de faire uniquement de la recherche, ou de simplement résoudre les conflits.
+[name="Amiya"]   Nous devons nous attaquer à tous les problèmes qui entourent les Infectés.
+[name="Amiya"]   C'est la seule façon pour Rhodes Island d'offrir à tous les Infectés une chance de survie...
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Nous les comprenons mieux que quiconque, parce que nous sommes, comme eux, des Infectés.
+[name="Dobermann"]  Peu importe qui est impliqué ou ce qu'il faut faire, Rhodes Island cherche à mettre fin à la propagation de la haine et de la maladie.
+[name="Dobermann"]  Dr {@nickname}, peut-être que ce sera aussi votre vocation.
+[name="Dobermann"]  ...C'est mon souhait, en tout cas.
+[Decision(options="De quoi parlez-vous... ?;...;J'ai besoin d'un peu plus de temps pour y réfléchir.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Nous vous laisserons le temps d'assimiler tout ça.
+[name="Dobermann"]  Mais le temps qui nous est imparti est compté.
+[name="Dobermann"]  Rassemblement, tout le monde. Nous partons !
+[name="Dobermann"]  Tout peut arriver d'ici au point de rendez-vous !
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Dialog]
+[Background]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[delay(time=1)]
+[name="Dobermann"]  (Amiya...)
+[name="Dobermann"]  (La situation à Chernobog est devenue très complexe. On ne peut pas se permettre de créer une pression supplémentaire pour l'équipe de secours. Mais...)
+[name="Amiya"]  (Combien de temps... nous reste-t-il ?)
+[name="Dobermann"]  (...Trois heures.)
+[name="Dobermann"]  (Dans trois heures, la ville entière sera engloutie par la Catastrophe.)
+[name="Dobermann"]  (Après ça, tout sera terminé.)
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Background(image="bg_cher_1",x=0, y=20, xScale=1.1, yScale=1.1, fadetime=1)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Delay(time=1)]
+[Character(name="char_1502_crowns#2")]
+[name="???"]  ......
+[name="???"]  Nous avons repéré des variables inconnues.
+[name="???"]  Prévenez les autres. Immédiatement.
+[name="???"]  Nous les prenons en chasse.
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Dialog]
+[Image]
